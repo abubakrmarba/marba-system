@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "MARBA AUTO PARTS",
+    "slug": "marba-auto-parts",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": { "backgroundColor": "#161615" },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.marba.autoparts"
+    },
+    "android": {
+      "package": "com.marba.autoparts",
+      "adaptiveIcon": { "backgroundColor": "#161615" }
+    }
+  }
+}
